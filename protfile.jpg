@@ -1,0 +1,1 @@
+Copy-Item "C:\Users\Mohammed\.cursor\projects\d-portfolio\assets\c__Users_Mohammed_AppData_Roaming_Cursor_User_workspaceStorage_25931357a64101d504a8a4b439baa851_images_IMG-20241017-WA0025-707968cf-5258-45d7-90f6-01a62ff9ddd0.png" -Destination "d:\portfolio\images\profile.png" -Force
